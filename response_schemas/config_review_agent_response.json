@@ -1,0 +1,18 @@
+{
+  "agent_id": "69a0fac6d3944ed378ab2dd1",
+  "agent_name": "Config & Review Agent",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "voice_config": null,
+  "response_schema": {
+    "message": "string",
+    "settings_updated": ["string"],
+    "compliance_summary": "string"
+  },
+  "example_response": {
+    "message": "The agent's response message",
+    "settings_updated": ["sample string"],
+    "compliance_summary": "Summary of compliance data if requested"
+  }
+}

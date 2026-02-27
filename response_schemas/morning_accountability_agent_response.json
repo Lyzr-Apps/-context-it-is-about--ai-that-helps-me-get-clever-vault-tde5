@@ -1,0 +1,18 @@
+{
+  "agent_id": "69a0fae59062382d494cb287",
+  "agent_name": "Morning Accountability Agent",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "has_module_outputs": false,
+  "voice_config": {
+    "initiator": "human",
+    "message": "",
+    "language": "English",
+    "voice": "ash"
+  },
+  "response_schema": {
+    "message": "string",
+    "goals_set": ["string"],
+    "call_summary": "string"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "morning_agent",
+      "type": "Agent",
+      "label": "Morning Accountability Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "intervention_agent",
+      "type": "Agent",
+      "label": "Intervention Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "config_agent",
+      "type": "Agent",
+      "label": "Config & Review Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "scheduler_node",
+      "type": "Scheduler",
+      "label": "Scheduled: Daily at 6:00 AM ET",
+      "nodeCategory": "text"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "morning_agent" },
+    { "source": "input_node", "target": "intervention_agent" },
+    { "source": "input_node", "target": "config_agent" },
+    { "source": "scheduler_node", "target": "morning_agent" }
+  ]
+}

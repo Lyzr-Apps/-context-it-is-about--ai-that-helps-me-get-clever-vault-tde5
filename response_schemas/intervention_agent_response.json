@@ -1,0 +1,18 @@
+{
+  "agent_id": "69a0fae59d5b0b588144c724",
+  "agent_name": "Intervention Agent",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "has_module_outputs": false,
+  "voice_config": {
+    "initiator": "human",
+    "message": "",
+    "language": "English",
+    "voice": "ash"
+  },
+  "response_schema": {
+    "message": "string",
+    "violation_type": "string",
+    "corrective_action": "string"
+  }
+}

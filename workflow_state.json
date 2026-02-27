@@ -1,0 +1,80 @@
+{
+  "app_name": "Mr. AIcountable",
+  "agents": [
+    {
+      "agent_id": "69a0fae59062382d494cb287",
+      "agent_name": "Morning Accountability Agent",
+      "agent_type": "voice",
+      "accessor": "websocket",
+      "description": "Conducts the daily morning planning call. Asks what the user wants to achieve, challenges vague goals, demands specific action plans, and sets measurable targets for the day. Uses tough love tone.",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.6,
+      "top_p": 0.9,
+      "voice_config": {
+        "initiator": "human",
+        "message": "",
+        "language": "English",
+        "voice": "ash"
+      },
+      "image_output_config": null,
+      "file_output": false,
+      "tool_configs": [],
+      "managed_agents": [],
+      "has_schedule": true,
+      "schedule_id": "69a0faec25d4d77f732e9450"
+    },
+    {
+      "agent_id": "69a0fae59d5b0b588144c724",
+      "agent_name": "Intervention Agent",
+      "agent_type": "voice",
+      "accessor": "websocket",
+      "description": "Places outbound intervention calls when behavioral violations are detected (excessive social media, missed wake-up). Confronts user directly, reminds them of stated goals, demands immediate corrective action. Tough and relentless.",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.6,
+      "top_p": 0.9,
+      "voice_config": {
+        "initiator": "human",
+        "message": "",
+        "language": "English",
+        "voice": "ash"
+      },
+      "image_output_config": null,
+      "file_output": false,
+      "tool_configs": [],
+      "managed_agents": [],
+      "has_schedule": false
+    },
+    {
+      "agent_id": "69a0fac6d3944ed378ab2dd1",
+      "agent_name": "Config & Review Agent",
+      "agent_type": "json",
+      "accessor": "result",
+      "description": "Text-based dashboard agent. Allows user to set/update wake-up times, social media limits, daily goals, and review accountability history including call logs and compliance streaks.",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1.0,
+      "voice_config": null,
+      "image_output_config": null,
+      "file_output": false,
+      "tool_configs": [],
+      "managed_agents": [],
+      "has_schedule": false
+    }
+  ],
+  "schedules": [
+    {
+      "schedule_id": "69a0faec25d4d77f732e9450",
+      "agent_id": "69a0fae59062382d494cb287",
+      "agent_name": "Morning Accountability Agent",
+      "cron_expression": "0 6 * * *",
+      "timezone": "America/New_York",
+      "message": "Good morning. Time for your daily accountability check-in. What are you going to accomplish today?",
+      "is_active": false,
+      "max_retries": 3,
+      "retry_delay": 300
+    }
+  ]
+}
